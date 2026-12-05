@@ -1,36 +1,67 @@
 {
-  "fill" : {
-    "linear-gradient" : [
+  "fill": {
+    "linear-gradient": [
       "display-p3:0.10000,0.12000,0.38000,1.00000",
       "display-p3:0.46000,0.27000,0.90000,1.00000"
     ]
   },
-  "groups" : [
+  "groups": [
     {
-      "layers" : [
-        { "image-name" : "artwork.svg", "name" : "artwork" },
-        { "image-name" : "bars.svg", "name" : "bars" }
+      "layers": [
+        {
+          "image-name": "artwork.svg",
+          "name": "artwork"
+        },
+        {
+          "image-name": "bars.svg",
+          "name": "bars"
+        }
       ],
-      "shadow" : { "kind" : "neutral", "opacity" : 0.4 },
-      "translucency" : { "enabled" : false, "value" : 0.5 }
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
     },
     {
-      "layers" : [
-        { "image-name" : "notch.svg", "name" : "notch" }
+      "layers": [
+        {
+          "image-name": "notch.svg",
+          "name": "notch"
+        }
       ],
-      "shadow" : { "kind" : "neutral", "opacity" : 0.6 },
-      "translucency" : { "enabled" : false, "value" : 0.5 }
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.6
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
     },
     {
-      "layers" : [
-        { "image-name" : "glow.svg", "name" : "glow" }
+      "layers": [
+        {
+          "image-name": "glow.svg",
+          "name": "glow"
+        }
       ],
-      "shadow" : { "kind" : "none", "opacity" : 0.5 },
-      "translucency" : { "enabled" : false, "value" : 0.5 }
+      "shadow": {
+        "kind": "none",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": false
     }
   ],
-  "supported-platforms" : {
-    "squares" : [
+  "supported-platforms": {
+    "squares": [
       "macOS"
     ]
   }
